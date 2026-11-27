@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #152847;
+  --color-primary-container: #2c3e5e;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #97a9cf;
+  --color-primary-fixed: #d7e3ff;
+  --color-primary-fixed-dim: #b5c7ee;
+  --color-on-primary-fixed: #061b3a;
+  --color-on-primary-fixed-variant: #354767;
+
+  --color-secondary: #7c5800;
+  --color-secondary-container: #ffc247;
+  --color-secondary-fixed: #ffdea7;
+  --color-secondary-fixed-dim: #f9bc41;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #715000;
+  --color-on-secondary-fixed: #271900;
+  --color-on-secondary-fixed-variant: #5e4200;
+
+  --color-tertiary: #1b2a31;
+  --color-tertiary-container: #314047;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #9cabb4;
+
+  --color-surface: #f7f9fb;
+  --color-surface-bright: #f7f9fb;
+  --color-surface-dim: #d8dadc;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f4f6;
+  --color-surface-container: #eceef0;
+  --color-surface-container-high: #e6e8ea;
+  --color-surface-container-highest: #e0e3e5;
+  --color-on-surface: #191c1e;
+  --color-on-surface-variant: #44474e;
+  --color-outline: #75777e;
+  --color-outline-variant: #c5c6ce;
+
+  --color-background: #f7f9fb;
+  --color-on-background: #191c1e;
+  --color-border-line: #dde5ef;
+  --color-ice-blue: #f0f4f9;
+  --color-warm-cream: #fffbf0;
+
+  --color-status-ok-bg: #e7f6ec;
+  --color-status-ok-text: #1d5b34;
+  --color-status-warn-bg: #fff3cd;
+  --color-status-warn-text: #7a5a00;
+  --color-status-alert-bg: #fde8e8;
+  --color-status-alert-text: #9b1c1c;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    overscroll-behavior: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

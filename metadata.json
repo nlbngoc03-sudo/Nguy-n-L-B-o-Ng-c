@@ -1,0 +1,6 @@
+{
+  "name": "WABS Logistics",
+  "description": "Shared & On-Demand Warehousing, 3PL Fulfillment, and Regional Distribution in Hoa Khanh Industrial Zone, Da Nang, Vietnam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
